@@ -27,7 +27,7 @@ Set or freeze your manpower, munitions and fuel, and raise your population cap.
   offers the download.
 - Windows 11 only: **Smart App Control** must be off (it blocks unsigned programs; see
   [below](#antivirus-smartscreen-and-smart-app-control)). On most PCs it already is.
-- Company of Heroes 3 from Steam. Tested game versions: **5.1.52176** and **5.1.52564**.
+- Company of Heroes 3 from Steam. Tested game versions: **5.1.52176**, **5.1.52564**, **5.1.52755** and **5.1.52954**.
 
 ## How to use
 
